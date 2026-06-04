@@ -1,0 +1,6 @@
+{
+  "name": "PDF Editor, Merger & Splitter",
+  "description": "A high-performance full client-side PDF utility to merge files, split pages, and draw or write text annotations directly on PDF pages in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
